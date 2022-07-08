@@ -62,11 +62,13 @@ number 值越小.透视效果越明显
 ***
 
 # transtion过渡
+需要事件触发（:hoever :focus :checked，...），只有两个状态（开始状态和结束状态，不能定义中间状态）的过渡效果。
 
-`transition: property duration timing-function delay;`
+一次性的，不能重复发生，除非一再触发。
+
 | 值 | 描述 | 说明 |
 |  ----  | ----  | ----  |
-| transition-property | 规定设置过渡效果的 CSS 属性的名称。 | 需要事件触发（:hoever :focus :checked，...），有2个状态才有过渡效果,只能定义开始状态和结束状态，不能定义中间状态，也就是说只有两个状态。 |
+| transition-property | 规定设置过渡效果的 CSS 属性的名称。 | 一条transition规则，只能定义一个属性的变化，不能涉及多个属性 |
 | transition-duration | 规定完成过渡效果需要多少秒或毫秒。| 默认值为0，为0时，表示变化是瞬时的，看不到过渡效果 |
 | transition-timing-function | 规定速度效果的速度曲线。 | liner ：匀速 ease-in：加速 ease-out：减速 ease-in-out：先加速再减速 cubic-bezier：三次贝塞尔曲线 |
 | transition-delay | 定义过渡效果何时开始。 | |
