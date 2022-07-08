@@ -4,8 +4,9 @@
 
 # 伪元素 ：：
 有内容的元素，但是不在DOM树。使用一个伪元素。伪对象要配合content属性一起使用
-`::before ::after`
+`::before ::after ::first-letter ::first-line`
+`::selection ::placeholder ::backdrop`
 
 before/:after是Css2的写法，::before/::after是Css3的写法
 所以css2的要比css3的兼容好  :before/:after 的兼容性要比::before/::after好
-不过在H5开发中建议使用::before/::after比较好
+不过在H5开发中建议使用::before/::after比较好 
