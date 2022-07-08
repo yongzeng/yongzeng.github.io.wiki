@@ -1,1 +1,1 @@
-Welcome to the yongzeng.github.io wiki!
+前路浩浩荡荡，万事尽可期待
