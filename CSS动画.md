@@ -106,3 +106,27 @@ width:300px;
 | animation-direction | 指定是否应该轮流反向播放动画。`normal reverse alternate alternate-reverse` |
 | animation-fill-mode | 规定当动画不播放时（当动画完成时，或当动画有一个延迟未开始播放时），要应用到元素的样式。none|forwards|backwards|both|initial|inherit |
 | animation-play-state | 运行running 已暂停paused。 |
+
+```css
+div
+{
+	width:100px;
+	height:100px;
+	background:red;
+	position:relative;
+	animation:mymove 5s infinite;
+	-webkit-animation:mymove 5s infinite; /*Safari and Chrome*/
+}
+
+@keyframes mymove
+{
+	from {left:0px;}
+	to {left:200px;}
+}
+
+@-webkit-keyframes mymove /*Safari and Chrome*/
+{
+	from {left:0px;}
+	to {left:200px;}
+}
+```
