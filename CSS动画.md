@@ -1,4 +1,8 @@
 # transform变形
+## transform-origin 原点
+`transform-origin: x-axis y-axis z-axis;`
+默认 50% 50% 0
+
 ## rotate旋转 【轴翻转】
 `rotate(deg) `
 `rotate3d(x,y,z,angle)`
