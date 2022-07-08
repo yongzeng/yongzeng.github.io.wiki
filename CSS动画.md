@@ -93,6 +93,16 @@ width:300px;
 ***
 
 # animation动画
+`animation: name duration timing-function delay iteration-count direction fill-mode play-state;`
+不需要触发，多帧，不限次数
 
-
-
+| 值 | 说明 |
+| -- | -- |
+| animation-name | @keyframes 动画指定一个名称 ，none指定有没有动画（可用于覆盖从级联的动画）。 |
+| animation-duration | 动画指定需要多少秒或毫秒完成,默认值为 0，意味着没有动画效果。 |
+| animation-timing-function | 设置动画将如何完成一个周期 |
+| animation-delay | 设置动画在启动前的延迟间隔。 |
+| animation-iteration-count | 定义动画的播放次数。 infinite 无限次 |
+| animation-direction | 指定是否应该轮流反向播放动画。`normal reverse alternate alternate-reverse` |
+| animation-fill-mode | 规定当动画不播放时（当动画完成时，或当动画有一个延迟未开始播放时），要应用到元素的样式。none|forwards|backwards|both|initial|inherit |
+| animation-play-state | 运行running 已暂停paused。 |
