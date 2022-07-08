@@ -1,5 +1,5 @@
 # transform变形
-## rotate角度 【轴翻转】
+## rotate旋转 【轴翻转】
 `rotate(deg) `
 `rotate3d(x,y,z,angle)`
 `rotateX(deg)`
@@ -21,7 +21,7 @@
 transform: translate(150px, 150px);
 ```
 
-## scale大小
+## scale缩放
 `scale(x[,y]?)`
 `scale3d(x,y,z)`
 `scaleX(x)`
