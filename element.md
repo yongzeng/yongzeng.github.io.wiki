@@ -3,12 +3,12 @@
 ```js
 
 <el-popover
-       :popper-options="{ boundariesElement: 'viewport', removeOnDestroy: true }"
+       :popper-options="{ boundariesElement: 'viewport', removeOnDestroy: true }"  //boundariesElement 默认的是body!
 <el-popover
 
 
   setTimeout(() => {
-     this.$refs[`popover${index}`][0].updatePopper()
+     this.$refs[`popover${index}`][0].updatePopper() //用来重新计算位置的
   }, 500)
 
 ```
