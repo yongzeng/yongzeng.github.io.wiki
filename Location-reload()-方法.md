@@ -1,4 +1,5 @@
-Location.reload(forcedReload) 方法用来刷新当前页面。
+`Location.reload(forcedReload) `
+方法用来刷新当前页面。
 
 forcedReload 该参数要求为布尔类型，默认为 false。
 
