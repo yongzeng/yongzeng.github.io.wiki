@@ -12,3 +12,6 @@
   }, 500)
 
 ```
+
+# table sortable排序混乱
+sortable 对应的字段返回null， 改成'' 就正常
