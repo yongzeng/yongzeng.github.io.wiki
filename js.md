@@ -1,12 +1,17 @@
 ## 异步迭代器 for await...of
 循环中需要异步
-
+```js
 循环体{
- console.log(111)
- promise(){resolve(ii)}//循环
-}
-console.log(33)
 
+ console.log(111)
+
+ promise(){resolve(ii)}//循环
+
+}
+
+console.log(33)
+```
+***
 
 × forEach await 回跳出循环  11 33 ii
 
