@@ -1,6 +1,15 @@
 ## 异步迭代器 for await...of
 循环中需要异步
 
-× forEach await 回跳出循环
+循环体{
+ console.log(111)
+ promise(){resolve(ii)}//循环
+}
+console.log(33)
 
-√ for await of  会按照循环 得到最后结果    循环等待每个Promise对象变为resolved状态才进入下一步
+
+× forEach await 回跳出循环  11 33 ii
+
+√ for await of  会按照循环 得到最后结果    循环等待每个Promise对象变为resolved状态才进入下一步  11 ii  11 ii 33
+
+× for of 同步进行循环，   11 11 11(几乎同时返回) 33 ii ii ii // 1560092345730 2000// 1560092345730 1000// 1560092346336 3000
