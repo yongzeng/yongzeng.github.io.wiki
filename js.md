@@ -1,4 +1,4 @@
-## 异步迭代器 for await...of
+# 异步迭代器 for await...of
 循环中需要异步
 ```js
  for await (variable of itrable){
