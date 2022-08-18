@@ -1,6 +1,13 @@
 ## 异步迭代器 for await...of
 循环中需要异步
 ```js
+ for await (variable of itrable){
+  statement
+ }
+```
+
+```js
+
 循环体{
 
  console.log(111)
