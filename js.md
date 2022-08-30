@@ -30,3 +30,7 @@ console.log(33)
 * url 直接下载静态文件
 * blob  --| 有请求 流文件
 * base64--| 有请求 一种编码
+
+# 定时器setTimeout 和 setInterval
+setTimeout  间隔时间
+setInterval 间隔时间 + 函数执行时间fnT
