@@ -32,5 +32,10 @@ console.log(33)
 * base64--| 有请求 一种编码
 
 # 定时器setTimeout 和 setInterval
-setTimeout  间隔时间
-setInterval 间隔时间 + 函数执行时间fnT
+
+* setTimeout  间隔时间 + 函数执行时间fnT
+
+* setInterval 间隔时间
+
+fnT>间隔时间 ，浏览器不会同时创建两个相同的间隔计时器.不依次执行。
+
