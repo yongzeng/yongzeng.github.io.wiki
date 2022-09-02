@@ -26,7 +26,9 @@ forcedReload 该参数要求为布尔类型，默认为 false。
 
 2、当取值为 false 或不传该参数时，浏览器则可能会从缓存中读取当前页面。
 
-#chrome waterfall
+***
+
+# chrome waterfall
 
 瀑中有好几种颜色：浅灰，深灰，橙色，绿色，蓝色结合上面的解释，颜色代表的含义了：
 
