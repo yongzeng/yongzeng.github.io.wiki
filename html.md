@@ -45,5 +45,5 @@ forcedReload 该参数要求为布尔类型，默认为 false。
 
 1. 数组，post请求拼接城字符串
 2. 数组字符串 JSON.stringfy()
-3. formData.append('key',aaaaaaa) //多次appned 循环 √  数组
-4. formData.append(`list[${index}].name`,aaaaaaa) 循环 没有尝试 数组对象
+3. `formData.append('key',aaaaaaa) //多次appned 循环 √  数组`
+4. `formData.append(`list[${index}].name`,aaaaaaa)` 循环 没有尝试 数组对象
