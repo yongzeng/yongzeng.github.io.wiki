@@ -40,3 +40,9 @@ forcedReload 该参数要求为布尔类型，默认为 false。
 
 纵向的紫色的线
 紫线之前，都是通过HTML文件进行加载的资源，要么是链接的SRC，要么是脚本的SRC;而紫线之后，就成了通过执行HTML文件加载进来的js script，进行加载资源的操作。
+
+# formData传递数组
+
+1. 数组，post请求拼接城字符串
+2. 数组字符串 JSON.stringfy()
+3. formData.append('key',aaaaaaa) //多次appned
