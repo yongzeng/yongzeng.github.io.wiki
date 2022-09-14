@@ -5,7 +5,7 @@
 `flex-shrink: 0; //只有不为0的元素才会被压缩`
 
 # 全局样式
-style lang="less" **scoped**
+`<style lang="less" scoped>`
 
 不要轻易使用，污染全局，若要用给定特定的css名称。
 若子组件使用，无论是否使用组件本地都被污染。千万不要写错成scope,完全改不动了。。。
