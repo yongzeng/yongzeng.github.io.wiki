@@ -9,3 +9,9 @@
 
 不要轻易使用，污染全局，若要用给定特定的css名称。
 若子组件使用，无论是否使用组件本地都被污染。千万不要写错成scope,完全改不动了。。。
+
+# 整页的背景色
+```
+    background: #ECE9E9 -webkit-gradient(linear, 0% 0%, 0% 100%, from(#fff), to(#ECE9E9));
+    background: #ECE9E9 -moz-linear-gradient(top, #fff, #ECE9E9);
+```
