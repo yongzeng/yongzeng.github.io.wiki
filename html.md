@@ -47,3 +47,7 @@ forcedReload 该参数要求为布尔类型，默认为 false。
 2. 数组字符串 JSON.stringfy()
 3. `formData.append('key',aaaaaaa) //多次appned 循环 √  数组`
 4. ```formData.append(\`list[${index}].name\`,aaaaaaa)``` 循环 没有尝试 数组对象
+
+#DOM 编辑
+1. dom 属性`contenteditable="true"`
+2. 样式 `-webkit-user-modify: read-write; `
