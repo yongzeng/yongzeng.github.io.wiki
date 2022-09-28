@@ -22,3 +22,9 @@ scope没有使用报错
 <template slot-scope="scope"> ×
 <template slot-scope="{}">  √
 ```
+
+# input 输入数字 oninput异常
+oninput 当输入中文的时候 v-model 失去绑定
+```
+<el-input v-model="ruleForm.XXX" oninput="value=value.replace(/[^\d]/g, '')" clearable></input>
+```
