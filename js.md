@@ -44,3 +44,20 @@ fnT>间隔时间 ，浏览器不会同时创建两个相同的间隔计时器.�
 比较大小是从第一位开始，若相等则依次继续。
 
 `'88'>'10000' //true`
+
+# return 和 return false 的区别
+1. return返回null，起到中断方法执行的效果，只要不return false事件处理函数将会继续执行，表单将提交。
+2. return false，事件处理函数会取消事件，不再继续向下执行。比如表单将终止提交。
+```js
+<form action="index.jsp" method="post" onsubmit="return submitTest();"> <INPUT value="www">
+ <input type="submit" value="submit">
+</form>
+
+<script>
+    function submitTest() {
+       return;
+    } 
+</script>
+上面这段代码将继续提交表单
+```
+ 
