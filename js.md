@@ -62,4 +62,7 @@ fnT>间隔时间 ，浏览器不会同时创建两个相同的间隔计时器.�
 ```
 
 # 原型链
+Object.prototype 的原型之母，任何原型都源自它
+Function.prototype 是构造函数之母，任何构造函数都由它创建，包括它自己
+
 ![原型链](https://segmentfault.com/img/remote/1460000008766300)
