@@ -62,4 +62,4 @@ fnT>间隔时间 ，浏览器不会同时创建两个相同的间隔计时器.�
 ```
 
 # 原型链
-![原型链](https://segmentfault.com/img/remote/1460000008766300)
+![原型链](https://segmentfault.com/img/remote/1460000020305153)
