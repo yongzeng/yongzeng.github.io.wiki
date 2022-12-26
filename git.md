@@ -1,5 +1,5 @@
  
-``<type>(<scope>): <subject>
+`<type>(<scope>): <subject>`
 
 *    feat：新功能（feature）
 *    fix：修补bug
