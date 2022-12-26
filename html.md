@@ -51,3 +51,7 @@ forcedReload 该参数要求为布尔类型，默认为 false。
 # DOM 编辑
 1. dom 属性`contenteditable="true"`
 2. 样式 `-webkit-user-modify: read-write; `
+
+# preload 和 prefetch 的区别
+preload 是告诉浏览器页面必定需要的资源，浏览器一定会加载这些资源。
+prefetch 是告诉浏览器页面可能需要的资源，浏览器不一定会加载这些资源。
