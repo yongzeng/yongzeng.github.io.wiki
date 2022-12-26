@@ -15,3 +15,25 @@
     background: #ECE9E9 -webkit-gradient(linear, 0% 0%, 0% 100%, from(#fff), to(#ECE9E9));
     background: #ECE9E9 -moz-linear-gradient(top, #fff, #ECE9E9);
 ```
+
+# 省略
+## 单行
+```
+    display: inline-block;
+    width: 300px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+```
+## 多行
+```
+    display: -webkit-box;
+    width: 300px;
+    word-break: break-all;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+  }
+```
+:after conent
