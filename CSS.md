@@ -36,4 +36,33 @@
     -webkit-box-orient: vertical;
   }
 ```
-:after conent
+mask盖住
+```
+.ellipsis-node {
+    position: relative;
+    line-height: 20px;
+    height: 40px;
+    overflow: hidden;
+    word-break: break-all;
+  }
+    .ellipsis-node::before {
+      content: '...';
+      position: absolute;
+      z-index: 1;
+      bottom: 0;
+      right: 0;
+      width: 1.5em;
+      padding-left: 3px;
+      box-sizing: border-box;
+      background-color: white;
+    }
+    .ellipsis-node::after {
+      content: '';
+      display: inline-block;
+      position: absolute;
+      z-index: 2;
+      width: 100%;
+      height: 100%;
+      background-color: white;
+    } 
+```
