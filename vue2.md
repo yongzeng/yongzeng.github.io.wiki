@@ -11,4 +11,5 @@
 
 　　2、父组件传值直接传对象，子组件收到对象后可随意改变对象的属性，但不能改变对象本身。
 
-　　3、父组件使用： v-model 
+　　3、父组件使用： v-model 。  v-model实现双向绑定的语法糖
+   `<input type="text" :value="username" @input="username = $event.target.value" />`
