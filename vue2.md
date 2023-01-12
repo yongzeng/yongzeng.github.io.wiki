@@ -13,3 +13,9 @@
 
 　　3、父组件使用： v-model 。  v-model实现双向绑定的语法糖
    `<input type="text" :value="username" @input="username = $event.target.value" />`
+
+# 验证切换
+
+表单验证  一会必填一会不必填
+
+`:rules="[{ required: <条件>, message: '此项必填', trigger: 'change' }]"`
