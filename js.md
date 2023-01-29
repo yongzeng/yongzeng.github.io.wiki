@@ -67,3 +67,6 @@ Object.prototype 的原型之母，任何原型都源自它
 Function.prototype 是构造函数之母，任何构造函数都由它创建，包括它自己
 
 ![原型链](https://segmentfault.com/img/remote/1460000008766300)
+
+# 表单禁用，按钮可以点击
+方法： 表单嵌入表单 不受影响
